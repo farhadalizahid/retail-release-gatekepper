@@ -1,0 +1,21 @@
+[2026-11-29 11:34:31] Initialized. Config path: /root/retail-deployment-lab/deployment-scripts/../config/deployment.yaml
+[2026-11-29 11:34:31] App: retail-app | Port: 5000 | Image: retail-app:faulty
+[2026-11-29 11:34:31] ===== Deployment attempt 1/2 =====
+[2026-11-29 11:34:31] No running container found (first deployment).
+[2026-11-29 11:34:31] Starting new version: retail-app:faulty
+[2026-11-29 11:34:32] Failed to start new version: Unable to find image 'retail-app:faulty' locally
+docker: Error response from daemon: pull access denied for retail-app, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+[2026-11-29 11:34:32] ROLLING BACK...
+[2026-11-29 11:34:32] No previous version to restore. Service is down.
+[2026-11-29 11:34:32] ===== Deployment attempt 2/2 =====
+[2026-11-29 11:34:32] No running container found (first deployment).
+[2026-11-29 11:34:32] Starting new version: retail-app:faulty
+[2026-11-29 11:34:34] Failed to start new version: Unable to find image 'retail-app:faulty' locally
+docker: Error response from daemon: pull access denied for retail-app, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+[2026-11-29 11:34:34] ROLLING BACK...
+[2026-11-29 11:34:34] No previous version to restore. Service is down.
+[2026-11-29 11:34:34] DEPLOYMENT BLOCKED: all attempts failed. Previous version restored.
