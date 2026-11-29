@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Retail Release Gatekeeper" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0891b2&height=260&section=header&text=Retail%20Release%20Gatekeeper&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Gated%20deployment%20%7C%20Health%20%26%20readiness%20checks%20%7C%20Automatic%20rollback&descSize=18&descAlignY=58" alt="Retail Release Gatekeeper" width="100%"/>
 </p>
 
 <p align="center">
@@ -15,8 +15,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-Farhad_Ali_Zahid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
-
-<h1 align="center">🛡️ Retail Release Gatekeeper</h1>
 
 <p align="center">
   <b>Stop bad releases before they reach your customers.</b><br/>
@@ -69,8 +67,6 @@ retail-release-gatekeeper/
 │   ├── Dockerfile
 │   ├── retail_app.py            # good version
 │   └── retail_app_faulty.py     # intentionally broken version
-├── assets/
-│   └── banner.svg
 ├── config/
 │   └── deployment.yaml          # gate rules and rollback settings
 ├── deployment-scripts/
@@ -169,6 +165,8 @@ Every run writes a timestamped log to `logs/`, for example `deploy_20261129_1635
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhad-ali-zahid-99a846446)
 
----
-
 <p align="center">⭐ If you found this useful, give the repo a star!</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt="footer"/>
+</p>
